@@ -80,7 +80,7 @@ Full Stack Developer • Otomasyon Sistemleri • Dijital Dönüşüm
 # 📫 Bana Ulaşın
 
 - 📧 İletişim: orcunozant@gmail.com
-- 🌐 Website: [orasyazilim.com](http://orasyazilim.com.tr/)
+- 🌐 Website: [orasyazilim.com.tr](http://orasyazilim.com.tr/)
 
 ---
 
